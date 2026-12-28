@@ -319,6 +319,7 @@ class iPhoneDeskClassifier:
                         status = "At desk (idle)"
                         color = (255, 165, 0)
                 else:
+                    pose_confidence = 0.0
                     status = "Away from desk"
                     color = (0, 0, 255)
 
